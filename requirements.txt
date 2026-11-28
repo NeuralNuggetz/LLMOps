@@ -10,3 +10,4 @@ langgraph
 ipykernel
 langfuse
 dagshub
+langchain-classic
