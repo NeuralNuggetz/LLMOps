@@ -11,3 +11,5 @@ ipykernel
 langfuse
 dagshub
 langchain-classic
+guardrails-ai-guardrails-pii
+guardrails-ai-bias-check
