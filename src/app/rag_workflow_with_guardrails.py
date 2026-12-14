@@ -64,11 +64,6 @@ def generation(state: GuardrailedRAGState) -> dict:
 
     query = state["query"]
     context = state["context"]
-
-def generation(state: GuardrailedRAGState) -> dict:
-
-    query = state["query"]
-    context = state["context"]
     prompt = state["prompt"]
 
     rag_chain = prompt | llm | StrOutputParser()
@@ -179,7 +174,7 @@ def error_fallback_node(state: GuardrailedRAGState) -> dict:
     )
 
     return {
-        "resposne": SOFT_FALLBACK_MESSAGE,
+        "resposne": CRITICAL_FALLBACK_MESSAGE,
         "retrieved_docs": state.get("retrieved_docs", [])
     }
 def soft_fallback_node(state: GuardrailedRAGState) -> dict:
