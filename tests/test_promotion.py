@@ -87,4 +87,4 @@ def test_promotion_majority_vote():
         f"Promotion gate failed: {better_or_equal_count}/{total} metrics better-than-or-equal-to "
         f"champion (need >= {MIN_METRICS_TO_PASS}/{total}); remaining metrics must still fall "
         f"within noise tolerance.\nPer-metric detail:\n{detail}"
-    ) 
+    )  
